@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Project Specific (Sensitive Data)
+*.json
+*.txt
+*.log
+*.csv
+
+# Extracted Hives
+*.hive
+*.save
+*.tmp
+
+# OS 
+.DS_Store
+Thumbs.db
