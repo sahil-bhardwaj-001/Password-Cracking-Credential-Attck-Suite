@@ -28,10 +28,10 @@ This tool is standalone and relies on standard Python libraries.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/password-attack-suite.git
+git clone https://github.com/sahil-bhardwaj-001/Password-Cracking-Credential-Attck-Suite.git
 
 # Navigate to the directory
-cd password-attack-suite
+cd Password-Cracking-Credential-Attck-Suite
 
 # Run the tool
 python3 cli.py
